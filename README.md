@@ -1,4 +1,4 @@
-# Monthly Maintenance Request Tracker (Advanced)
+# Monthly Maintenance Request Tracker 
 
 Advanced demo version with:
 - User / Admin / Technician roles (JWT auth)
